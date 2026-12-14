@@ -1,4 +1,4 @@
-name: hounddog-test-typescript
+name: hounddog-test-typescript-dev
 
 services:
   server:
